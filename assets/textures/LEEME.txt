@@ -1,1 +1,0 @@
-Coloca aqui tus texturas reales (.png / .jpg) y configuralas en script.js.

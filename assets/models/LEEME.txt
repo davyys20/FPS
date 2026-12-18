@@ -1,1 +1,0 @@
-Coloca aqui tus modelos 3D reales (.glb / .gltf) y configuralos en script.js.
